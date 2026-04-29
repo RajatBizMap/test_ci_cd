@@ -1,0 +1,11 @@
+stages:
+  - deploy_dev
+
+deploy_dev:
+  stage: deploy_dev
+  only:
+    - under_developing
+  tags:
+    - dev
+  script:
+    - bash scripts/deploy_dev.sh
